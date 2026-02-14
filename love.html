@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>สำหรับเธอ 💖</title>
+
+<style>
+body{
+    margin:0;
+    font-family:sans-serif;
+    background: linear-gradient(135deg,#ff9ecf,#b892ff);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+.card{
+    background: rgba(0,0,0,0.3);
+    padding:40px;
+    border-radius:25px;
+    width:420px;
+}
+
+/* 🔥 รูปใหญ่ขึ้น */
+img{
+    width:320px;
+    border-radius:20px;
+    margin:20px 0;
+}
+
+/* 🔥 ข้อความใหญ่ */
+h1{
+    font-size:32px;
+}
+p{
+    font-size:20px;
+}
+
+/* 🔥 ปุ่มใหญ่ */
+button{
+    padding:15px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+#love{
+    display:none;
+    margin-top:20px;
+    font-size:24px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🌸 สำหรับเธอคนพิเศษ 🌸</h1>
+<p>คนน่ารัก 💕</p>
+
+<img src="ei.jpg">
+
+<button onclick="playMusic()">🎵 เปิดเพลง</button>
+<br>
+<button onclick="showLove()">💌 เปิดจดหมาย</button>
+
+<p id="love">
+ไม่รู้จะพิมพ์ไรแต่ดีใจจังที่น้องชอบเราวันนี้เรามีความสุขมากๆเลยรักนะครับ ❤️
+</p>
+
+</div>
+
+<audio id="music">
+    <source src="e.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic(){
+    document.getElementById("music").play();
+}
+
+function showLove(){
+    document.getElementById("love").style.display="block";
+}
+</script>
+
+</body>
+</html>
